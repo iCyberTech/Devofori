@@ -149,9 +149,9 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:46px 0 60px;colo
 .apply .f span{font-weight:700;font-size:15px}
 .apply .f em{font-style:normal;color:var(--faint);font-weight:600}
 .apply .f small,.muted-p{color:var(--muted);font-size:14px}
-.apply input[type=text],.apply input[type=email],.apply input[type=tel],.apply textarea{width:100%;font:inherit;color:var(--text);background:var(--surface-2);border:1px solid var(--line-2);border-radius:14px;padding:13px 15px;transition:border-color .2s,box-shadow .2s}
+.apply input[type=text],.apply input[type=email],.apply input[type=tel],.apply textarea,.apply select{width:100%;font:inherit;color:var(--text);background:var(--surface-2);border:1px solid var(--line-2);border-radius:14px;padding:13px 15px;transition:border-color .2s,box-shadow .2s}
 .apply textarea{resize:vertical;min-height:110px}
-.apply input:focus,.apply textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(255,107,0,.16)}
+.apply input:focus,.apply textarea:focus,.apply select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(255,107,0,.16)}
 .apply .two{display:grid;gap:16px;grid-template-columns:1fr 1fr}
 @media (max-width:640px){.apply .two{grid-template-columns:1fr}}
 .apply .radios{display:flex;flex-wrap:wrap;gap:10px}
